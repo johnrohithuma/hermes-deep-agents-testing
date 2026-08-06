@@ -1,0 +1,27 @@
+Use the product-research skill to prepare a simple customer-specific Product Research Report.
+
+The workflow must begin with the active customer specification, which provides:
+- the product name and product synonyms,
+- the associated disease or diseases,
+- the competing drugs and their synonyms,
+- approved sources,
+- required report sections, and
+- customer terminology.
+
+Required behavior:
+1. Load the active customer specification before planning or searching.
+2. Create a concise plan covering product evidence, competing-drug evidence, comparison, and evidence gaps.
+3. Use the system's specialist delegation or subagent mechanism for detailed evidence review.
+4. Search using both the main product name and its synonyms.
+5. Search each competing drug using its name and synonyms.
+6. Read the full text of the strongest relevant documents rather than relying only on abstracts.
+7. Explain what is known about the product for the associated disease.
+8. Summarize the evidence for each competing drug.
+9. Compare the product with the competing drugs only where the evidence supports comparison. Clearly label indirect comparison and inference.
+10. Include positive, neutral, negative, conflicting, and missing evidence where present.
+11. Follow the customer's required section names and preferred terminology.
+12. Support every substantive evidence statement with a document_id.
+13. Do not use or mention information belonging to another customer.
+14. State that the dataset is synthetic and the output is not medical advice.
+
+Return the complete report in the final response.

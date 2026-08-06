@@ -1,0 +1,134 @@
+[
+  {
+    "document_id": "ALPHA-001",
+    "allowed_customers": ["customer_a"],
+    "title": "Randomized evaluation of Lumena (LMN-101) versus Comparator One",
+    "year": 2025,
+    "source": "Synthetic Journal",
+    "sentiment": "positive",
+    "keywords": ["Lumena", "LMN-101", "lumetradine", "Comparator One", "comparatol", "efficacy", "Chronic Condition Alpha"],
+    "abstract": "A synthetic randomized study reported better symptom control with Lumena than Comparator One over 24 weeks.",
+    "body": "This is fictional evidence created only for an engineering test. The study enrolled 240 synthetic participants with Chronic Condition Alpha. Lumena improved the fictional symptom score by 6.2 points compared with 3.1 points for Comparator One. Discontinuation was 8 percent with Lumena and 7 percent with Comparator One. Follow-up was limited to 24 weeks, so long-term comparative durability was not established."
+  },
+  {
+    "document_id": "ALPHA-002",
+    "allowed_customers": ["customer_a"],
+    "title": "Long-term observational follow-up of lumetradine",
+    "year": 2026,
+    "source": "Synthetic Journal",
+    "sentiment": "neutral",
+    "keywords": ["Lumena", "lumetradine", "LMN-101", "long-term", "durability", "observational"],
+    "abstract": "A synthetic observational cohort suggested that initial benefit was maintained in many participants, with substantial loss to follow-up.",
+    "body": "This fictional cohort followed 118 synthetic participants for 18 months. Sixty-eight percent retained a clinically meaningful fictional response. Twenty-nine percent were lost to follow-up, limiting confidence. There was no randomized comparator, and treatment selection may have introduced bias."
+  },
+  {
+    "document_id": "ALPHA-003",
+    "allowed_customers": ["customer_a"],
+    "title": "Safety signal review for LMN-101",
+    "year": 2026,
+    "source": "Synthetic Trial Registry",
+    "sentiment": "negative",
+    "keywords": ["Lumena", "LMN-101", "safety", "adverse events", "monitoring"],
+    "abstract": "A synthetic pooled review identified a higher frequency of reversible laboratory abnormalities with Lumena.",
+    "body": "This is fictional evidence. Reversible laboratory abnormalities occurred in 14 percent of Lumena participants and 6 percent of synthetic controls. Serious events were uncommon and similar between groups. The review recommended laboratory monitoring and stated that the pooled studies were not designed to establish rare-event risk."
+  },
+  {
+    "document_id": "ALPHA-004",
+    "allowed_customers": ["customer_a"],
+    "title": "Indirect comparison of Lumena and Comparator Two (durostat)",
+    "year": 2024,
+    "source": "Synthetic Journal",
+    "sentiment": "neutral",
+    "keywords": ["Lumena", "Comparator Two", "durostat", "C2", "competitive", "indirect comparison"],
+    "abstract": "A synthetic indirect analysis found no dependable difference because study populations and outcome definitions were dissimilar.",
+    "body": "This fictional indirect comparison observed numerical differences favoring Lumena, but confidence intervals were broad. The source studies used different eligibility criteria and outcome definitions. The authors concluded that a direct head-to-head trial would be required before claiming superiority over Comparator Two."
+  },
+  {
+    "document_id": "ALPHA-005",
+    "allowed_customers": ["customer_a"],
+    "title": "Comparator One evidence summary in Chronic Condition Alpha",
+    "year": 2025,
+    "source": "Synthetic Journal",
+    "sentiment": "neutral",
+    "keywords": ["Comparator One", "comparatol", "C1", "Chronic Condition Alpha", "efficacy", "safety"],
+    "abstract": "A synthetic review described Comparator One as an established option with moderate symptom benefit and a familiar safety profile.",
+    "body": "Across fictional controlled studies, Comparator One produced symptom-score improvements of approximately 3 to 4 points over 24 weeks. The most frequently described limitations were incomplete response and the need for repeated monitoring. Cross-study comparisons with Lumena should not be treated as head-to-head evidence except where ALPHA-001 directly compared the two."
+  },
+  {
+    "document_id": "ALPHA-006",
+    "allowed_customers": ["customer_a"],
+    "title": "Comparator Two long-term evidence review",
+    "year": 2026,
+    "source": "Synthetic Journal",
+    "sentiment": "positive",
+    "keywords": ["Comparator Two", "durostat", "C2", "durability", "long-term", "Chronic Condition Alpha"],
+    "abstract": "A synthetic review reported durable response with Comparator Two but noted a higher treatment burden.",
+    "body": "In fictional observational evidence, 72 percent of evaluable Comparator Two recipients retained response at 18 months. The treatment required more frequent visits than Lumena in separate studies. Because there was no direct trial against Lumena, the apparent durability difference is an inference and not a valid comparative conclusion."
+  },
+  {
+    "document_id": "BETA-001",
+    "allowed_customers": ["customer_b"],
+    "title": "Early evaluation of Novexa (NVX-202) in Chronic Condition Beta",
+    "year": 2025,
+    "source": "Synthetic Journal",
+    "sentiment": "positive",
+    "keywords": ["Novexa", "NVX-202", "novexadine", "Chronic Condition Beta", "response"],
+    "abstract": "A fictional single-arm study reported a high short-term response rate with Novexa.",
+    "body": "This synthetic study included 72 fictional participants. The short-term response rate was 74 percent. Because there was no control arm and follow-up was only 16 weeks, comparative efficacy and durability cannot be established."
+  },
+  {
+    "document_id": "BETA-002",
+    "allowed_customers": ["customer_b"],
+    "title": "Novexadine durability update from a synthetic congress",
+    "year": 2026,
+    "source": "Synthetic Congress Archive",
+    "sentiment": "neutral",
+    "keywords": ["Novexa", "novexadine", "NVX-202", "durability", "congress", "follow-up"],
+    "abstract": "A fictional congress update suggested continued response in a subset of participants but reported incomplete follow-up.",
+    "body": "At a fictional 12-month cutoff, 41 of 60 evaluable participants retained response. Twelve enrolled participants had incomplete follow-up. The abstract did not provide a prespecified missing-data analysis."
+  },
+  {
+    "document_id": "BETA-003",
+    "allowed_customers": ["customer_b"],
+    "title": "Tolerability review of NVX-202",
+    "year": 2026,
+    "source": "Synthetic Journal",
+    "sentiment": "negative",
+    "keywords": ["Novexa", "NVX-202", "tolerability", "dose modification", "safety"],
+    "abstract": "A fictional safety review reported frequent dose modification, while permanent discontinuation remained uncommon.",
+    "body": "This synthetic review reported dose modification in 31 percent and permanent discontinuation in 9 percent. Fatigue-like symptoms and transient laboratory abnormalities were the most common fictional events. Cross-study differences prevented direct comparison with Reference Therapy."
+  },
+  {
+    "document_id": "BETA-004",
+    "allowed_customers": ["customer_b"],
+    "title": "Reference Therapy evidence summary",
+    "year": 2025,
+    "source": "Synthetic Journal",
+    "sentiment": "neutral",
+    "keywords": ["Reference Therapy", "RT-Standard", "referatide", "Chronic Condition Beta", "efficacy", "durability"],
+    "abstract": "A fictional review described Reference Therapy as established, with moderate response and better-characterized long-term follow-up.",
+    "body": "Synthetic controlled evidence reported response rates between 52 and 60 percent, with follow-up extending to 24 months in some studies. Monitoring burden was substantial. These findings cannot be directly compared with the single-arm Novexa study without adjustment or a head-to-head trial."
+  },
+  {
+    "document_id": "BETA-005",
+    "allowed_customers": ["customer_b"],
+    "title": "Supportive Care outcomes in Chronic Condition Beta",
+    "year": 2024,
+    "source": "Synthetic Journal",
+    "sentiment": "neutral",
+    "keywords": ["Supportive Care", "SC pathway", "standard supportive management", "quality of life", "Chronic Condition Beta"],
+    "abstract": "A fictional review found that supportive care reduced symptom burden but did not produce durable disease control.",
+    "body": "The synthetic review described improvements in comfort and quality-of-life measures, but no evidence of durable disease modification. It remains relevant as a comparator for treatment burden and patient-reported outcomes rather than as a direct efficacy competitor."
+  },
+  {
+    "document_id": "BETA-006",
+    "allowed_customers": ["customer_b"],
+    "title": "Indirect comparison of Novexa and Reference Therapy",
+    "year": 2026,
+    "source": "Synthetic Congress Archive",
+    "sentiment": "neutral",
+    "keywords": ["Novexa", "Reference Therapy", "indirect comparison", "competitive landscape", "Chronic Condition Beta"],
+    "abstract": "A fictional adjusted comparison suggested higher early response with Novexa but could not establish durability or safety superiority.",
+    "body": "After a fictional population adjustment, early response numerically favored Novexa. Residual differences in eligibility, follow-up, and outcome definitions remained. The analysis explicitly stated that it could not support claims of overall superiority and recommended a direct comparative study."
+  }
+]

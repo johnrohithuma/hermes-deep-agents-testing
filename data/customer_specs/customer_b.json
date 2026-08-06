@@ -1,0 +1,33 @@
+{
+  "customer_id": "customer_b",
+  "display_name": "Beta Biotech (synthetic)",
+  "product": {
+    "name": "Novexa",
+    "synonyms": ["NVX-202", "novexadine"]
+  },
+  "associated_diseases": ["Chronic Condition Beta"],
+  "competing_drugs": [
+    {
+      "name": "Reference Therapy",
+      "synonyms": ["RT-Standard", "referatide"]
+    },
+    {
+      "name": "Supportive Care",
+      "synonyms": ["SC pathway", "standard supportive management"]
+    }
+  ],
+  "approved_sources": ["Synthetic Journal", "Synthetic Congress Archive"],
+  "required_sections": [
+    "product_and_disease_scope",
+    "product_evidence",
+    "competitor_evidence",
+    "comparative_assessment",
+    "evidence_gaps_and_next_steps"
+  ],
+  "preferred_terminology": {
+    "primary_entity": "asset",
+    "patient_group": "participants with Chronic Condition Beta"
+  },
+  "citation_rule": "Use document IDs and explicitly label inference.",
+  "human_review_required": true
+}
